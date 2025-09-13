@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-21NUS5T_SQL2022DW.ChinookDW"
+  DTS:DTSID="{F28D6301-B64B-4F58-8A9B-77AE899C4180}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-21NUS5T\SQL2022DW;Initial Catalog=ChinookDW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-DESAFIO_1_ETL-{F28D6301-B64B-4F58-8A9B-77AE899C4180}DESKTOP-21NUS5T\SQL2022DW.ChinookDW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
